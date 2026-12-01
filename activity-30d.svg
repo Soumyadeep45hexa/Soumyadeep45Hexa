@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="410" viewBox="0 0 1120 410" role="img" aria-labelledby="chart-title chart-desc">
   <title id="chart-title">GitHub contribution activity</title>
-  <desc id="chart-desc">23 contributions across 6 active days in the last 30 days.</desc>
+  <desc id="chart-desc">21 contributions across 5 active days in the last 30 days.</desc>
   <defs>
     <linearGradient id="chart-bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#111821" stop-opacity="0.72"/>
@@ -10,8 +10,8 @@
   <rect x="0.5" y="0.5" width="1119" height="409" rx="18" fill="url(#chart-bg)" stroke="none"/>
   <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
     <text x="70" y="34" fill="#f0f6fc" font-size="20" font-weight="700" letter-spacing="-0.25">GitHub contribution activity</text>
-    <text x="70" y="58" fill="#8b949e" font-size="12">@Soumyadeep45hexa · Nov 01, 2026 → Nov 30, 2026</text>
-    <text x="70" y="78" fill="#8b949e" font-size="12" opacity="0.94">30 days · 23 contributions · 6 active days · peak 8 · Updated 2026-11-30 01:15 UTC · Today partial · Snapshot 8d150c006a</text>
+    <text x="70" y="58" fill="#8b949e" font-size="12">@Soumyadeep45hexa · Nov 02, 2026 → Dec 01, 2026</text>
+    <text x="70" y="78" fill="#8b949e" font-size="12" opacity="0.94">30 days · 21 contributions · 5 active days · peak 8 · Updated 2026-12-01 12:08 UTC · Today partial · Snapshot 51dc010d38</text>
     <g transform="translate(896,30)" font-size="12" fill="#8b949e">
       <rect x="3" y="-5" width="17" height="8" rx="2" fill="#39d353"/>
       <text x="33" y="4">Daily</text>
@@ -27,19 +27,18 @@
     <line x1="70" y1="348.00" x2="1078" y2="348.00" stroke="#21262d" stroke-width="1" opacity="0.9"/>
     <text x="56" y="352.00" fill="#8b949e" font-size="12" text-anchor="end" opacity="0.82">0</text>
     <g data-chart-series="daily-bars">
-      <rect data-series="daily" x="74.8" y="297.12" width="24" height="50.88" rx="1.8" fill="#39d353" opacity="0.82"/>
-    <rect data-series="daily" x="175.6" y="297.12" width="24" height="50.88" rx="1.8" fill="#39d353" opacity="0.82"/>
-    <rect data-series="daily" x="209.2" y="195.37" width="24" height="152.63" rx="1.8" fill="#39d353" opacity="0.82"/>
-    <rect data-series="daily" x="410.8" y="144.49" width="24" height="203.51" rx="1.8" fill="#39d353" opacity="0.82"/>
-    <rect data-series="daily" x="780.4" y="246.25" width="24" height="101.75" rx="1.8" fill="#39d353" opacity="0.82"/>
-    <rect data-series="daily" x="814" y="322.56" width="24" height="25.44" rx="1.8" fill="#39d353" opacity="0.82"/>
+      <rect data-series="daily" x="142" y="297.12" width="24" height="50.88" rx="1.8" fill="#39d353" opacity="0.82"/>
+    <rect data-series="daily" x="175.6" y="195.37" width="24" height="152.63" rx="1.8" fill="#39d353" opacity="0.82"/>
+    <rect data-series="daily" x="377.2" y="144.49" width="24" height="203.51" rx="1.8" fill="#39d353" opacity="0.82"/>
+    <rect data-series="daily" x="746.8" y="246.25" width="24" height="101.75" rx="1.8" fill="#39d353" opacity="0.82"/>
+    <rect data-series="daily" x="780.4" y="322.56" width="24" height="25.44" rx="1.8" fill="#39d353" opacity="0.82"/>
     </g>
-    <path data-series="trend" d="M 86.80 326.12 C 98.00 326.12, 109.20 326.12, 120.40 326.12 C 131.60 326.12, 142.80 326.12, 154.00 326.12 C 165.20 326.12, 176.40 322.58, 187.60 319.00 C 198.80 315.42, 210.00 297.12, 221.20 297.12 C 232.40 297.12, 243.60 297.12, 254.80 297.12 C 266.00 297.12, 277.20 308.36, 288.40 311.62 C 299.60 314.88, 310.80 319.00, 322.00 319.00 C 333.20 319.00, 344.40 319.00, 355.60 319.00 C 366.80 319.00, 378.00 319.00, 389.20 319.00 C 400.40 319.00, 411.60 297.12, 422.80 297.12 C 434.00 297.12, 445.20 319.00, 456.40 319.00 C 467.60 319.00, 478.80 319.00, 490.00 319.00 C 501.20 319.00, 512.40 319.00, 523.60 319.00 C 534.80 319.00, 546.00 319.00, 557.20 319.00 C 568.40 319.00, 579.60 319.00, 590.80 319.00 C 602.00 319.00, 613.20 319.00, 624.40 319.00 C 635.60 319.00, 646.80 348.00, 658.00 348.00 C 669.20 348.00, 680.40 348.00, 691.60 348.00 C 702.80 348.00, 714.00 348.00, 725.20 348.00 C 736.40 348.00, 747.60 348.00, 758.80 348.00 C 770.00 348.00, 781.20 335.41, 792.40 333.50 C 803.60 331.59, 814.80 329.94, 826.00 329.94 C 837.20 329.94, 848.40 329.94, 859.60 329.94 C 870.80 329.94, 882.00 329.94, 893.20 329.94 C 904.40 329.94, 915.60 329.94, 926.80 329.94 C 938.00 329.94, 949.20 329.94, 960.40 329.94 C 971.60 329.94, 982.80 329.94, 994.00 329.94 C 1005.20 329.94, 1016.40 342.53, 1027.60 344.44 C 1038.80 346.34, 1050.00 346.81, 1061.20 348.00" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.94" vector-effect="non-scaling-stroke"/>
-    <text x="86.80" y="389" fill="#8b949e" font-size="12" text-anchor="start" opacity="0.86">Nov 01</text>
-    <text x="288.40" y="389" fill="#8b949e" font-size="12" text-anchor="middle" opacity="0.86">Nov 07</text>
-    <text x="490.00" y="389" fill="#8b949e" font-size="12" text-anchor="middle" opacity="0.86">Nov 13</text>
-    <text x="658.00" y="389" fill="#8b949e" font-size="12" text-anchor="middle" opacity="0.86">Nov 18</text>
-    <text x="859.60" y="389" fill="#8b949e" font-size="12" text-anchor="middle" opacity="0.86">Nov 24</text>
-    <text x="1061.20" y="389" fill="#8b949e" font-size="12" text-anchor="end" opacity="0.86">Nov 30</text>
+    <path data-series="trend" d="M 86.80 326.12 C 98.00 326.12, 109.20 326.12, 120.40 326.12 C 131.60 326.12, 142.80 322.58, 154.00 319.00 C 165.20 315.42, 176.40 297.12, 187.60 297.12 C 198.80 297.12, 210.00 297.12, 221.20 297.12 C 232.40 297.12, 243.60 308.36, 254.80 311.62 C 266.00 314.88, 277.20 319.00, 288.40 319.00 C 299.60 319.00, 310.80 319.00, 322.00 319.00 C 333.20 319.00, 344.40 319.00, 355.60 319.00 C 366.80 319.00, 378.00 297.12, 389.20 297.12 C 400.40 297.12, 411.60 319.00, 422.80 319.00 C 434.00 319.00, 445.20 319.00, 456.40 319.00 C 467.60 319.00, 478.80 319.00, 490.00 319.00 C 501.20 319.00, 512.40 319.00, 523.60 319.00 C 534.80 319.00, 546.00 319.00, 557.20 319.00 C 568.40 319.00, 579.60 319.00, 590.80 319.00 C 602.00 319.00, 613.20 348.00, 624.40 348.00 C 635.60 348.00, 646.80 348.00, 658.00 348.00 C 669.20 348.00, 680.40 348.00, 691.60 348.00 C 702.80 348.00, 714.00 348.00, 725.20 348.00 C 736.40 348.00, 747.60 335.41, 758.80 333.50 C 770.00 331.59, 781.20 329.94, 792.40 329.94 C 803.60 329.94, 814.80 329.94, 826.00 329.94 C 837.20 329.94, 848.40 329.94, 859.60 329.94 C 870.80 329.94, 882.00 329.94, 893.20 329.94 C 904.40 329.94, 915.60 329.94, 926.80 329.94 C 938.00 329.94, 949.20 329.94, 960.40 329.94 C 971.60 329.94, 982.80 342.53, 994.00 344.44 C 1005.20 346.34, 1016.40 348.00, 1027.60 348.00 C 1038.80 348.00, 1050.00 348.00, 1061.20 348.00" fill="none" stroke="#58a6ff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" opacity="0.94" vector-effect="non-scaling-stroke"/>
+    <text x="86.80" y="389" fill="#8b949e" font-size="12" text-anchor="start" opacity="0.86">Nov 02</text>
+    <text x="288.40" y="389" fill="#8b949e" font-size="12" text-anchor="middle" opacity="0.86">Nov 08</text>
+    <text x="490.00" y="389" fill="#8b949e" font-size="12" text-anchor="middle" opacity="0.86">Nov 14</text>
+    <text x="658.00" y="389" fill="#8b949e" font-size="12" text-anchor="middle" opacity="0.86">Nov 19</text>
+    <text x="859.60" y="389" fill="#8b949e" font-size="12" text-anchor="middle" opacity="0.86">Nov 25</text>
+    <text x="1061.20" y="389" fill="#8b949e" font-size="12" text-anchor="end" opacity="0.86">Dec 01</text>
   </g>
 </svg>
